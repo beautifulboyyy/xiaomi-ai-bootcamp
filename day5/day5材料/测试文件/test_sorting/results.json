@@ -1,0 +1,522 @@
+[
+  {
+    "candidate_name": "张伟",
+    "硬性匹配": {
+      "score": 4,
+      "reason": "学历为大专，未达到JD要求的本科及以上；经验年限无法从简历中明确判断，但项目经历均为短期课程设计或个人项目，缺乏1-3年相关工作经验的明确证据；必备技能中，Python、PyTorch、LLM/大模型、RAG、Prompt Engineering在简历中均有提及，但掌握深度和实际应用能力存疑。",
+      "confidence": "high"
+    },
+    "岗位适配": {
+      "score": 3,
+      "reason": "项目经历与岗位相关度低：智能客服系统为课程设计，仅调用外部API，未涉及大模型微调、RAG系统搭建或Agent开发等核心职责；个人博客搭建与AI应用开发无关；缺乏任何工作或实习经历，无法评估实际项目落地能力。",
+      "confidence": "high"
+    },
+    "信息质量": {
+      "score": 5,
+      "reason": "简历描述存在明显夸大和堆砌嫌疑：技能列表罗列了大量语言和框架（如Rust、C++、K8s、多云平台），但项目经历仅涉及基础Python和API调用，深度和广度不匹配；项目描述过于简略，缺乏具体技术细节、成果量化或个人贡献说明；自我评价较为笼统，缺乏具体事例支撑。",
+      "confidence": "high"
+    },
+    "_elapsed": 7.48,
+    "_success": true,
+    "_index": 0,
+    "_weighted_score": 3.7,
+    "_rank_weighted": 19,
+    "_rank_硬性匹配": 18,
+    "_rank_岗位适配": 16,
+    "_rank_信息质量": 17
+  },
+  {
+    "candidate_name": "李芳",
+    "硬性匹配": {
+      "score": 9,
+      "reason": "学历达标（本科），经验年限符合（1-3年要求，候选人有6个月实习+项目经验，接近下限）。必备技能全部覆盖：Python（3年）、PyTorch（独立训练）、LLM/大模型（项目使用ChatGLM-6B）、RAG（独立构建系统）、Prompt Engineering（熟悉）。加分技能也掌握LangChain和向量数据库（Chroma/Milvus）。",
+      "confidence": "high"
+    },
+    "岗位适配": {
+      "score": 8,
+      "reason": "项目经历高度相关：法律文书RAG系统直接对应岗位职责中的RAG系统搭建，使用了LangChain、向量数据库、大模型（ChatGLM-6B），并涉及分段策略优化。电商评论项目展示了NLP基础（BERT、T5）。实习经历参与知识库问答系统迭代，优化chunk和rerank，与岗位AI应用开发落地方向一致。但缺少明确的大模型微调和Agent开发经验，深度上略有不足。",
+      "confidence": "high"
+    },
+    "信息质量": {
+      "score": 9,
+      "reason": "简历描述清晰具体，可信度高。项目经历量化明确：法律系统用2万份判决书、分段策略对比效果提升23%、律师试用数据（日均15次、准确率78%）；电商项目有数据量（10万条）、模型指标（F1=0.89、ROUGE-L=0.41）；实习经历有具体成果（召回率从71%提升到83%）。技能描述有年限和具体应用，无模糊或夸大表述。",
+      "confidence": "high"
+    },
+    "_elapsed": 6.97,
+    "_success": true,
+    "_index": 1,
+    "_weighted_score": 8.5,
+    "_rank_weighted": 6,
+    "_rank_硬性匹配": 2,
+    "_rank_岗位适配": 6,
+    "_rank_信息质量": 1
+  },
+  {
+    "candidate_name": "王浩然",
+    "硬性匹配": {
+      "score": 5,
+      "reason": "学历达标（985本科），但经验年限不足（仅有3个月实习，远低于1-3年要求）。必备技能掌握情况：仅掌握Python，对PyTorch仅为“了解”且无项目应用，完全未提及LLM/大模型、RAG、Prompt Engineering等核心技能。加分技能（LangChain、向量数据库等）也未涉及。",
+      "confidence": "high"
+    },
+    "岗位适配": {
+      "score": 3,
+      "reason": "项目经历与岗位相关度极低。两个课程项目分别为图像分类（ResNet）和传统后端开发（Spring Boot），均未涉及大模型、RAG、Agent等AI应用开发核心内容。实习经历为后端开发（Java），与AI应用开发岗位职责不匹配。自我评价中“希望在AI方向深入发展”表明其为转型候选人，缺乏直接经验。",
+      "confidence": "high"
+    },
+    "信息质量": {
+      "score": 6,
+      "reason": "简历描述基本清晰、具体，如项目中的技术栈（PyTorch、ResNet-18）、准确率（93%）、实习时间与职责（CRUD接口）均有提及。但部分信息深度不足，例如“了解PyTorch”未说明具体掌握程度或应用经验；项目描述中“参考GitHub开源代码”可能暗示独立开发能力有限。整体可信，无明显夸大或堆砌。",
+      "confidence": "medium"
+    },
+    "_elapsed": 5.6,
+    "_success": true,
+    "_index": 2,
+    "_weighted_score": 4.2,
+    "_rank_weighted": 16,
+    "_rank_硬性匹配": 15,
+    "_rank_岗位适配": 17,
+    "_rank_信息质量": 15
+  },
+  {
+    "candidate_name": "陈思雨",
+    "硬性匹配": {
+      "score": 5,
+      "reason": "学历达标（本科）。经验年限无法从简历中明确判断，但项目经历和工作经历描述模糊，无法确认是否满足1-3年要求。必备技能中仅明确提及‘会用Python’，对PyTorch、LLM/大模型、RAG、Prompt Engineering等核心技能的掌握程度未作说明，仅模糊提及‘用过一些AI相关的工具和平台’。",
+      "confidence": "low"
+    },
+    "岗位适配": {
+      "score": 4,
+      "reason": "项目经历与岗位有一定相关性（智能问答项目），但描述过于笼统，仅提及‘负责了部分模块的开发工作’和‘取得了一定的效果提升’，未说明具体技术栈（如是否涉及RAG、LLM）、个人职责深度及可量化的成果。工作经历描述为‘参与AI相关项目，详情可面试沟通’，无法评估其与岗位职责（大模型微调、RAG系统搭建、Agent开发）的匹配度。",
+      "confidence": "low"
+    },
+    "信息质量": {
+      "score": 3,
+      "reason": "简历信息质量较低，存在大量模糊和笼统的描述。例如：技能部分使用‘会用’、‘用过一些’等非量化表述；项目经历未说明具体技术、个人贡献和成果；工作经历和自我评价均以‘详情可面试沟通’、‘细节面试详聊’代替具体信息，缺乏可信度和细节支撑。",
+      "confidence": "high"
+    },
+    "_elapsed": 5.46,
+    "_success": true,
+    "_index": 3,
+    "_weighted_score": 4.1,
+    "_rank_weighted": 17,
+    "_rank_硬性匹配": 16,
+    "_rank_岗位适配": 11,
+    "_rank_信息质量": 20
+  },
+  {
+    "candidate_name": "刘洋",
+    "硬性匹配": {
+      "score": 6,
+      "reason": "学历达标（本科），但专业为机械工程（辅修计算机），非完全对口。经验年限约1.5年，满足1-3年要求。必备技能中，Python有自学基础，PyTorch为了解程度，LLM/大模型、RAG、Prompt Engineering在项目中有初步实践（个人AI助手项目），但掌握深度和熟练度信息不足，未明确提及。加分技能中提到了LangChain，但向量数据库、Docker、Agent开发未提及。",
+      "confidence": "medium"
+    },
+    "岗位适配": {
+      "score": 5,
+      "reason": "项目经历与岗位有一定相关性：个人AI助手项目涉及RAG和LangChain，与岗位职责中的RAG系统搭建、Agent开发方向相关，但项目状态为“进行中”，深度和完成度未知。工业缺陷检测项目为CV方向，与当前AI应用开发（侧重LLM）的直接相关性较弱。工作经历为机械工程师，与AI应用开发岗位无直接匹配。整体来看，有转行意愿和初步实践，但缺乏与岗位核心职责（大模型微调、成熟RAG系统、Agent开发）直接对应的、有深度的项目经验或工作成果。",
+      "confidence": "high"
+    },
+    "信息质量": {
+      "score": 8,
+      "reason": "简历描述清晰、具体、可信。项目经历给出了具体技术栈（YOLOv8, LangChain+OpenAI API）、量化成果（mAP 0.76, 博客阅读量2000+, GitHub 35 stars）和当前状态（进行中，优化chunk策略）。工作经历和转行动机描述真实、有说服力。技能描述客观（如“了解PyTorch”、“自学2年”），未发现明显夸大或堆砌。信息组织有条理，重点突出。",
+      "confidence": "high"
+    },
+    "_elapsed": 8.31,
+    "_success": true,
+    "_index": 4,
+    "_weighted_score": 5.9,
+    "_rank_weighted": 9,
+    "_rank_硬性匹配": 9,
+    "_rank_岗位适配": 9,
+    "_rank_信息质量": 6
+  },
+  {
+    "candidate_name": "赵明远",
+    "硬性匹配": {
+      "score": 5,
+      "reason": "学历达标（本科），经验年限满足（2年）。但必备技能掌握不足：仅Python为‘能写脚本’，未提及PyTorch、LLM/大模型、RAG、Prompt Engineering等核心技能。加分技能中仅Docker有经验，但未涉及LangChain、向量数据库、Agent开发。",
+      "confidence": "high"
+    },
+    "岗位适配": {
+      "score": 3,
+      "reason": "项目经历与岗位相关度低。两个项目均为Java后端/微服务架构，与AI应用开发（大模型微调、RAG、Agent）无直接关联。智能推荐服务项目仅涉及模型对接和A/B Test，未体现AI模型开发或工程化能力。工作经历为Java后端开发，与AI应用开发工程师岗位职责不匹配。",
+      "confidence": "high"
+    },
+    "信息质量": {
+      "score": 7,
+      "reason": "简历描述清晰、具体、可信。项目经历有明确的技术栈、量化成果（如P99从800ms降至120ms、可用性提升）。自我评价中提到‘最近在补AI工程化的能力’，表明对自身短板有认知，但未提供具体学习或实践证据。",
+      "confidence": "high"
+    },
+    "_elapsed": 5.25,
+    "_success": true,
+    "_index": 5,
+    "_weighted_score": 4.4,
+    "_rank_weighted": 15,
+    "_rank_硬性匹配": 17,
+    "_rank_岗位适配": 18,
+    "_rank_信息质量": 10
+  },
+  {
+    "candidate_name": "林小雪",
+    "硬性匹配": {
+      "score": 9,
+      "reason": "候选人学历为浙江大学计算机科学与技术硕士，满足‘本科及以上’要求。虽然简历未明确标注工作年限，但其硕士在读（2023-2026）及一段为期一年的研究助理经历，符合‘1-3年’经验要求的弹性范围。必备技能方面，候选人明确掌握Python、PyTorch、LLM/大模型、RAG、Prompt Engineering全部五项，且描述具体（如掌握RAG、Fine-tuning、Prompt Engineering）。",
+      "confidence": "high"
+    },
+    "岗位适配": {
+      "score": 9,
+      "reason": "项目经历与岗位职责高度相关。‘企业知识库问答平台’实习项目直接对应RAG系统搭建，处理大规模文档并优化检索效果（MRR提升15%），体现了实际落地能力。‘多模态文档理解系统’研究生课题涉及大模型（LayoutLMv3）应用，并有论文产出，展示了技术深度。工作经历中的‘大模型微调和评测’也与岗位要求的‘大模型微调’直接匹配。加分技能如LangChain、向量数据库（Chroma/FAISS）均有使用经验。",
+      "confidence": "high"
+    },
+    "信息质量": {
+      "score": 9,
+      "reason": "简历描述清晰、具体、可信。技能点量化明确（如Python 5年、PyTorch 3年）。项目经历提供了具体背景（金融公司、50万份文档）、技术方案（引入rerank模块）和量化成果（准确率91%、MRR提升15%）。工作经历有明确的时间段和职责描述。整体信息详实，无模糊或夸大表述。",
+      "confidence": "high"
+    },
+    "_elapsed": 6.54,
+    "_success": true,
+    "_index": 6,
+    "_weighted_score": 9.0,
+    "_rank_weighted": 2,
+    "_rank_硬性匹配": 3,
+    "_rank_岗位适配": 1,
+    "_rank_信息质量": 2
+  },
+  {
+    "candidate_name": "周大鹏",
+    "硬性匹配": {
+      "score": 6,
+      "reason": "学历达标（本科）。经验年限（10年）远超要求的1-3年，可能意味着成本较高或岗位定位不符。必备技能中，Python（3年）和Docker（加分项）符合，但PyTorch仅‘了解基础’，LLM/RAG/Prompt Engineering仅在业余项目中有所涉及，掌握深度和熟练度不足，未明确体现对PyTorch的熟练应用和对LLM/RAG的系统性掌握。",
+      "confidence": "high"
+    },
+    "岗位适配": {
+      "score": 5,
+      "reason": "项目经历与岗位有一定相关性：业余项目‘公司内部AI助手’使用了LangChain和GPT-3.5，涉及RAG和Prompt Engineering，但描述为‘业余项目，2个月’，深度和工程复杂度存疑。主要工作经历（推荐系统工程化）侧重于工程化落地和团队管理，与AI应用开发（大模型微调、Agent开发）的直接相关性较弱。整体来看，候选人具备工程化能力，但AI应用开发的专项经验（尤其是大模型微调、Agent开发）不足，更像是一位正在转型的资深工程师。",
+      "confidence": "high"
+    },
+    "信息质量": {
+      "score": 7,
+      "reason": "简历结构清晰，教育背景、技能、项目、工作经历描述具体。项目经历给出了时间、技术栈和成果（如‘解决了客服团队查文档效率低的问题’、‘QPS 5000+’），较为可信。但部分技能描述（如‘了解PyTorch基础，跑过官方教程’）和项目描述（‘业余项目’）相对模糊，未能充分展示在AI应用开发领域的深度和具体贡献。自我评价‘正在转型’也印证了这一点。",
+      "confidence": "high"
+    },
+    "_elapsed": 6.71,
+    "_success": true,
+    "_index": 7,
+    "_weighted_score": 5.7,
+    "_rank_weighted": 10,
+    "_rank_硬性匹配": 10,
+    "_rank_岗位适配": 10,
+    "_rank_信息质量": 11
+  },
+  {
+    "candidate_name": "吴敏",
+    "硬性匹配": {
+      "score": 6,
+      "reason": "学历达标（本科），经验年限满足（2年）。必备技能掌握情况：Python（3年）达标；PyTorch仅‘了解’且未在项目中体现，不达标；LLM/大模型、RAG、Prompt Engineering仅通过个人demo有初步接触，未达到‘熟悉’或‘掌握’程度，不达标。必备技能5项中仅Python一项明确达标。",
+      "confidence": "high"
+    },
+    "岗位适配": {
+      "score": 4,
+      "reason": "项目经历与岗位相关度低：个人AI对话机器人demo为纯prompt实现，未涉及RAG、大模型微调或Agent开发，与岗位核心职责（大模型微调、RAG系统搭建、Agent开发）不匹配。工作经历为测试开发，与AI应用开发岗位无直接关联。仅‘对AI有浓厚兴趣’的自我评价和‘正在系统学习’表明潜力，但缺乏实际AI项目经验。",
+      "confidence": "high"
+    },
+    "信息质量": {
+      "score": 7,
+      "reason": "简历描述整体清晰、具体、可信：教育背景、工作经历时间线明确；项目经历描述了具体技术栈（OpenAI API + Gradio）和成果（覆盖200+接口）；技能描述有年限和用途说明（如Python用于测试自动化）。未发现明显夸大或堆砌，但部分技能描述（如‘了解PyTorch’）较为模糊，未提供具体应用实例。",
+      "confidence": "high"
+    },
+    "_elapsed": 5.85,
+    "_success": true,
+    "_index": 8,
+    "_weighted_score": 5.2,
+    "_rank_weighted": 11,
+    "_rank_硬性匹配": 11,
+    "_rank_岗位适配": 12,
+    "_rank_信息质量": 12
+  },
+  {
+    "candidate_name": "郑天宇",
+    "硬性匹配": {
+      "score": 8,
+      "reason": "学历达标（硕士），经验年限（应届生，无工作经验）不满足1-3年要求。必备技能中，Python和PyTorch熟练，熟悉LLM/大模型（有微调研究），但简历未明确提及RAG和Prompt Engineering。加分技能（LangChain、向量数据库、Docker、Agent开发）均未提及。",
+      "confidence": "high"
+    },
+    "岗位适配": {
+      "score": 7,
+      "reason": "项目经历与岗位职责高度相关：大模型高效微调方法研究（1.5年）直接对应大模型微调，且有EMNLP论文发表，深度足够。但缺少RAG系统搭建、Agent开发等岗位核心职责的直接经验。文本摘要系统项目（T5）与AI应用开发相关，但深度和广度有限。无工作/实习经历，缺乏实际落地经验。",
+      "confidence": "high"
+    },
+    "信息质量": {
+      "score": 9,
+      "reason": "简历描述清晰、具体、可信：教育背景（学校、专业、GPA）、技能（具体技术栈和掌握程度）、项目经历（时长、具体方法、数据集、量化结果、成果）均明确。无模糊或夸大表述，信息密度高，专业性强。",
+      "confidence": "high"
+    },
+    "_elapsed": 5.24,
+    "_success": true,
+    "_index": 9,
+    "_weighted_score": 7.7,
+    "_rank_weighted": 7,
+    "_rank_硬性匹配": 7,
+    "_rank_岗位适配": 7,
+    "_rank_信息质量": 3
+  },
+  {
+    "candidate_name": "孙丽丽",
+    "硬性匹配": {
+      "score": 4,
+      "reason": "学历达标（本科）。经验年限（3年）满足要求。但必备技能掌握严重不足：仅‘自学1年Python’，未提及PyTorch、LLM/大模型、RAG、Prompt Engineering等核心技能；加分技能（LangChain、向量数据库等）也未体现。整体技能储备与岗位要求差距较大。",
+      "confidence": "high"
+    },
+    "岗位适配": {
+      "score": 3,
+      "reason": "项目经历与岗位相关度低。‘AI写作助手产品设计’是产品设计角色，技术实现仅为‘用ChatGPT API搭建简单原型’，未涉及大模型微调、RAG系统搭建、Agent开发等核心职责。‘数据报表自动化’是数据分析脚本，与AI应用开发关联弱。工作经历为产品经理，虽负责AI产品线，但技术开发经验不足，属于转型初期。",
+      "confidence": "high"
+    },
+    "信息质量": {
+      "score": 6,
+      "reason": "简历描述清晰、具体，如项目时间、技术栈（Python+pandas）、成果（节省2小时）等。但部分信息存在模糊或与岗位匹配度低的问题，如‘了解基本的机器学习概念’过于宽泛，‘正在补技术能力’表明当前能力不足。整体可信，但技术深度信息有限。",
+      "confidence": "medium"
+    },
+    "_elapsed": 4.7,
+    "_success": true,
+    "_index": 10,
+    "_weighted_score": 3.9,
+    "_rank_weighted": 18,
+    "_rank_硬性匹配": 19,
+    "_rank_岗位适配": 19,
+    "_rank_信息质量": 16
+  },
+  {
+    "candidate_name": "钱伟",
+    "硬性匹配": {
+      "score": 9,
+      "reason": "学历达标（本科），经验年限满足（2年工作经验，在1-3年范围内）。必备技能全部掌握：Python（4年）、PyTorch（2年）、LLM/大模型（项目涉及）、RAG（核心技能）、Prompt Engineering（项目隐含）。加分技能掌握较多：LangChain、向量数据库（Chroma、Milvus）、Docker。",
+      "confidence": "high"
+    },
+    "岗位适配": {
+      "score": 9,
+      "reason": "项目经历与岗位高度相关且有深度。核心项目‘企业级RAG平台’直接对应岗位职责中的‘RAG系统搭建’，并展示了从零到一的完整落地能力（处理百万级文档、混合检索优化、多轮对话）。工作经历为AI工程师，负责RAG产品和语音识别服务，与岗位职责‘AI应用的开发与落地’完全匹配。加分技能如LangChain、向量数据库、Docker在项目中均有应用。",
+      "confidence": "high"
+    },
+    "信息质量": {
+      "score": 8,
+      "reason": "简历描述清晰、具体、可信。项目经历量化指标明确（如‘召回率提升22%’、‘日均查询2000+’、‘准确率95%+’），职责描述具体（如‘从零搭建’、‘引入hybrid search’）。技能描述有年限和熟练度（如‘Python（4年）’）。整体信息扎实，无明显模糊或夸大。轻微不足：自我评价略显笼统，但项目经历已充分支撑。",
+      "confidence": "high"
+    },
+    "_elapsed": 5.46,
+    "_success": true,
+    "_index": 11,
+    "_weighted_score": 8.8,
+    "_rank_weighted": 4,
+    "_rank_硬性匹配": 4,
+    "_rank_岗位适配": 2,
+    "_rank_信息质量": 7
+  },
+  {
+    "candidate_name": "冯晓燕",
+    "硬性匹配": {
+      "score": 6,
+      "reason": "学历达标（硕士），经验年限满足（2年）。但必备技能掌握不足：仅Python熟练，PyTorch仅了解基础，LLM/大模型、RAG、Prompt Engineering均未在简历中体现，仅提及‘正在学习’。加分技能（LangChain、向量数据库、Docker、Agent开发）也未提及。",
+      "confidence": "high"
+    },
+    "岗位适配": {
+      "score": 4,
+      "reason": "项目经历与岗位相关度低：Kaggle比赛和用户流失预测项目均为传统机器学习（XGBoost、sklearn），未涉及大模型微调、RAG系统搭建、Agent开发等核心职责。工作经历为数据分析师，侧重数据分析和传统建模，与AI应用开发工程师的岗位要求匹配度不足。",
+      "confidence": "high"
+    },
+    "信息质量": {
+      "score": 7,
+      "reason": "简历描述清晰具体：教育背景、技能、项目经历（含具体技术栈和成果指标如AUC）、工作经历（含时间线和职责）均有明确说明。自我评价坦诚，未夸大能力，但‘正在学习大模型相关技术’表述较模糊，缺乏具体学习内容或成果。",
+      "confidence": "high"
+    },
+    "_elapsed": 4.09,
+    "_success": true,
+    "_index": 12,
+    "_weighted_score": 5.2,
+    "_rank_weighted": 12,
+    "_rank_硬性匹配": 12,
+    "_rank_岗位适配": 13,
+    "_rank_信息质量": 13
+  },
+  {
+    "candidate_name": "韩志强",
+    "硬性匹配": {
+      "score": 2,
+      "reason": "学历达标（本科），但专业为汉语言文学，与AI/计算机相关度极低。经验年限（3年）满足要求，但工作内容为语文教学，与AI应用开发无关。必备技能（Python, PyTorch, LLM, RAG, Prompt Engineering）在简历中完全未提及，掌握数量为0。",
+      "confidence": "high"
+    },
+    "岗位适配": {
+      "score": 1,
+      "reason": "项目经历（公众号运营、作文辅导）与AI应用开发岗位无任何相关性。工作经历（语文教师）与岗位职责（大模型微调、RAG系统搭建、Agent开发）完全不匹配。无任何机器学习、AI框架或相关项目经验。",
+      "confidence": "high"
+    },
+    "信息质量": {
+      "score": 5,
+      "reason": "简历描述清晰、具体、可信（如公众号粉丝增长数据、教学时长），但内容与目标岗位严重不符。信息完整，但未提供任何与AI技能相关的证据，存在信息缺失。",
+      "confidence": "high"
+    },
+    "_elapsed": 3.76,
+    "_success": true,
+    "_index": 13,
+    "_weighted_score": 2.1,
+    "_rank_weighted": 20,
+    "_rank_硬性匹配": 20,
+    "_rank_岗位适配": 20,
+    "_rank_信息质量": 18
+  },
+  {
+    "candidate_name": "曹文斌",
+    "硬性匹配": {
+      "score": 10,
+      "reason": "候选人学历为CMU硕士，远超本科要求；经验方面，硕士期间有实习和项目经历，符合1-3年经验要求；必备技能（Python, PyTorch, LLM/大模型, RAG, Prompt Engineering）全部掌握，且在项目中实际应用。",
+      "confidence": "high"
+    },
+    "岗位适配": {
+      "score": 9,
+      "reason": "项目经历高度相关：毕业项目涉及大模型推理优化（LLaMA-2-70B），实习项目搭建了多语言RAG系统，直接对应岗位职责中的大模型微调、RAG系统搭建；工作经历为ML Engineer实习，参与模型推理优化和serving基础设施，与AI应用开发落地高度匹配。技能方面，熟悉LangChain、vLLM等加分项，且具备分布式训练、CUDA等深度工程能力。",
+      "confidence": "high"
+    },
+    "信息质量": {
+      "score": 9,
+      "reason": "简历描述清晰具体：项目经历有明确时间、技术栈（TensorRT-LLM、LLaMA-2-70B）、量化成果（延迟降低40%、处理200万+文档）和产出（论文投稿MLSys 2025）；工作经历有公司、职位、时间和具体职责；专业技能列出具体工具和年限。信息可信，无模糊或夸大表述。",
+      "confidence": "high"
+    },
+    "_elapsed": 4.95,
+    "_success": true,
+    "_index": 14,
+    "_weighted_score": 9.3,
+    "_rank_weighted": 1,
+    "_rank_硬性匹配": 1,
+    "_rank_岗位适配": 3,
+    "_rank_信息质量": 4
+  },
+  {
+    "candidate_name": "魏东",
+    "硬性匹配": {
+      "score": 9,
+      "reason": "学历达标（本科），经验年限（3年）满足1-3年要求。必备技能全部掌握：Python（6年）、PyTorch（2年）、RAG、Agent（项目经历中提及）、Prompt Engineering（AI客服系统项目隐含）。加分技能也全部覆盖：LangChain、Docker、K8s（简历中提及）。",
+      "confidence": "high"
+    },
+    "岗位适配": {
+      "score": 9,
+      "reason": "项目经历与岗位高度相关：主导的AI客服系统项目直接涉及大模型应用（多轮对话、知识库/RAG）、Agent开发（工单系统），且有从零到一的完整落地经验。开源LLM评测工具项目体现了对大模型生态的深入理解和工程化能力。工作经历为创业公司CTO，负责技术架构，与岗位的AI应用开发与落地职责匹配。",
+      "confidence": "high"
+    },
+    "信息质量": {
+      "score": 8,
+      "reason": "简历描述清晰、具体、可信。项目经历有明确的职责（主导）、成果（50万融资、服务20+企业、GitHub 200+ stars）和时间线。技能描述量化（年限）且与项目经历相互印证。自我评价坦诚（创业失败但技术能力没丢），动机明确。唯一轻微不足是部分技能（如Prompt Engineering）未在项目中显式点明，但可从项目性质合理推断。",
+      "confidence": "high"
+    },
+    "_elapsed": 5.66,
+    "_success": true,
+    "_index": 15,
+    "_weighted_score": 8.8,
+    "_rank_weighted": 5,
+    "_rank_硬性匹配": 5,
+    "_rank_岗位适配": 4,
+    "_rank_信息质量": 8
+  },
+  {
+    "candidate_name": "沈欣怡",
+    "硬性匹配": {
+      "score": 8,
+      "reason": "学历达标（硕士，超过本科要求）；经验年限满足（1.5年工作经验+硕士期间项目经验，符合1-3年要求）；必备技能掌握情况：Python（4年）和PyTorch（2年）完全匹配，但简历未明确提及LLM/大模型、RAG、Prompt Engineering的深度掌握，仅在项目中提及使用LangChain和GPT-4，因此必备技能掌握约3/5。",
+      "confidence": "high"
+    },
+    "岗位适配": {
+      "score": 7,
+      "reason": "项目经历与岗位相关度中等：医疗知识问答demo（LangChain+GPT-4）直接涉及RAG和Prompt Engineering，但规模较小（2个月个人项目）；医学影像项目（U-Net）与AI应用开发相关，但更偏向计算机视觉而非大模型应用。工作经历（算法工程师）与岗位职责（AI应用开发）有重叠，但具体工作内容未明确是否涉及大模型微调、Agent开发等核心职责。加分技能中LangChain有提及，但向量数据库、Docker、Agent开发未体现。",
+      "confidence": "medium"
+    },
+    "信息质量": {
+      "score": 8,
+      "reason": "简历描述清晰具体：教育背景、技能年限、项目细节（如Dice=0.91、合作医院）、工作时间线均明确；自我评价简洁可信，突出了交叉背景优势。未发现模糊或夸大表述，但医疗知识问答demo的深度和成果未详细说明（如知识库规模、问答效果）。",
+      "confidence": "high"
+    },
+    "_elapsed": 5.22,
+    "_success": true,
+    "_index": 16,
+    "_weighted_score": 7.5,
+    "_rank_weighted": 8,
+    "_rank_硬性匹配": 8,
+    "_rank_岗位适配": 8,
+    "_rank_信息质量": 9
+  },
+  {
+    "candidate_name": "杨明",
+    "硬性匹配": {
+      "score": 6,
+      "reason": "学历达标（本科），但经验年限不满足（无相关工作经历，仅培训班项目）。必备技能中，Python（培训班6个月）和LangChain（会用）部分匹配，但PyTorch仅‘了解基本用法’，LLM/大模型、RAG、Prompt Engineering的掌握深度不足（仅通过API调用和简单demo体现）。",
+      "confidence": "high"
+    },
+    "岗位适配": {
+      "score": 4,
+      "reason": "项目经历与岗位相关但深度不足：RAG问答demo（2周）和聊天机器人（1周）均为培训班短期项目，仅使用公开数据集和简单功能，缺乏实际业务场景落地经验。无工作/实习经历，无法体现大模型微调、Agent开发等核心职责的实践能力。",
+      "confidence": "high"
+    },
+    "信息质量": {
+      "score": 5,
+      "reason": "简历描述较清晰但内容单薄：技能部分使用‘了解’‘会用’等模糊表述，项目经历仅说明技术栈和时长，未体现具体成果、挑战或个人贡献。自我评价坦诚但缺乏差异化亮点，整体可信度一般。",
+      "confidence": "medium"
+    },
+    "_elapsed": 3.85,
+    "_success": true,
+    "_index": 17,
+    "_weighted_score": 4.8,
+    "_rank_weighted": 14,
+    "_rank_硬性匹配": 13,
+    "_rank_岗位适配": 14,
+    "_rank_信息质量": 19
+  },
+  {
+    "candidate_name": "朱俊杰",
+    "硬性匹配": {
+      "score": 9,
+      "reason": "候选人学历为北京大学计算机科学与技术博士，远超岗位要求的本科及以上。经验方面，简历显示其博士研究（2019-2025）及实习（2023.06-2024.12）累计超过3年，满足1-3年经验要求。必备技能方面，候选人精通Python（8年）、PyTorch（5年），并明确掌握RAG、Agent，且研究方向为自然语言处理（涵盖LLM/大模型），完全覆盖所有必备技能。",
+      "confidence": "high"
+    },
+    "岗位适配": {
+      "score": 9,
+      "reason": "项目经历与岗位高度相关且深入。核心项目‘中文大模型预训练’直接对应大模型开发，负责数据清洗和tokenizer训练，模型取得C-Eval前10的成果。‘多模态文档理解’项目展示了模型应用能力。实习经历‘参与大模型对齐和评测’与岗位职责中的‘大模型微调’、‘RAG系统搭建’（对齐是关键环节）直接相关。技能中‘掌握RAG、Agent’也与岗位职责完全匹配。整体展现了从预训练到应用的全链条能力。",
+      "confidence": "high"
+    },
+    "信息质量": {
+      "score": 9,
+      "reason": "简历描述清晰、具体、可信。技能部分量化了经验年限（Python 8年，PyTorch 5年）。项目经历具体说明了角色（核心成员）、时长（2年、1.5年）、职责（数据清洗、tokenizer训练）和可验证的成果（C-Eval前10，DocVQA SOTA）。工作经历明确了公司类型（大厂AI实验室）、职位、时间和具体工作内容（大模型对齐和评测）。没有发现模糊、夸大或堆砌的表述。",
+      "confidence": "high"
+    },
+    "_elapsed": 5.41,
+    "_success": true,
+    "_index": 18,
+    "_weighted_score": 9.0,
+    "_rank_weighted": 3,
+    "_rank_硬性匹配": 6,
+    "_rank_岗位适配": 5,
+    "_rank_信息质量": 5
+  },
+  {
+    "candidate_name": "马超",
+    "硬性匹配": {
+      "score": 6,
+      "reason": "学历达标（本科）。经验年限（4年）超出JD要求的1-3年。必备技能中，Python掌握（4年），但以运维脚本为主，与AI开发深度要求有差距；了解机器学习概念、会调用OpenAI API，但未明确掌握PyTorch、LLM/大模型、RAG、Prompt Engineering等核心技能。加分技能中，熟悉Docker，但未提及LangChain、向量数据库、Agent开发。",
+      "confidence": "high"
+    },
+    "岗位适配": {
+      "score": 4,
+      "reason": "项目经历与岗位相关度较低。AI日志分析工具项目仅使用GPT API进行日志分析，属于应用层调用，未涉及大模型微调、RAG系统搭建或Agent开发等核心职责。运维自动化平台项目与AI应用开发关联度弱。工作经历为运维/DevOps，与AI应用开发工程师的岗位职责匹配度不高，简历明确表示AI是自学的新方向。",
+      "confidence": "high"
+    },
+    "信息质量": {
+      "score": 7,
+      "reason": "简历描述整体清晰、具体。技能部分明确列出了技术栈和年限（如Python 4年），项目经历给出了具体技术（GPT API、FastAPI）、时长（2个月、4个月）和成果（准确率约70%）。工作经历时间线明确。但部分描述存在模糊性，如“了解基本的机器学习概念”、“会调用OpenAI API”深度不足，且未提供更具体的AI项目细节或学习成果来支撑其转型意愿。",
+      "confidence": "high"
+    },
+    "_elapsed": 5.33,
+    "_success": true,
+    "_index": 19,
+    "_weighted_score": 5.2,
+    "_rank_weighted": 13,
+    "_rank_硬性匹配": 14,
+    "_rank_岗位适配": 15,
+    "_rank_信息质量": 14
+  }
+]

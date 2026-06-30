@@ -1,0 +1,28 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Python
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+
+# Database
+*.db
+
+# Local brainstorming previews
+.superpowers/
+
+# Local app runtime
+src/backend/uploads/
+src/frontend/node_modules/
+src/frontend/dist/
+
+# IDE
+.vscode/
+.idea/
